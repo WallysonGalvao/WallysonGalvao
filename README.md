@@ -14,9 +14,9 @@ I build apps for iOS and Android. My favorite bugs are the ones that come with a
 
 I like making animations feel right, keeping apps useful offline, and working across the stack when a feature needs it.
 
-<p align="center">
+<!-- <p align="center">
 <img align='center' src="https://github-readme-stats.vercel.app/api?username=WallysonGalvao&show_icons=true&theme=tokyonight">
-</p>
+</p> -->
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=WallysonGalvao&theme=0)](https://git-wrapped.com/profiles/WallysonGalvao)
 
